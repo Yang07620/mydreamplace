@@ -1,0 +1,254 @@
+body {
+    margin: 0px;
+    padding: 0px;
+
+    font-family: 'SF Pro Display', sans-serif;
+}
+
+h1, p, ul, button {
+    margin: 0px;
+    padding: 0px;
+}
+
+.boxEstructuraTotal {
+    max-width: 1440px;
+    width: 100%;
+    height: fit-content;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+a {
+    text-decoration: none;
+}
+
+ul {
+    list-style: none;
+}
+
+/* A. Navegador */
+
+nav {
+    max-width: 1440px;
+    width: 100%;
+    height: 68px;
+
+    display: none;
+    justify-content: space-around;
+    align-items: center;
+
+    border: 1px solid black;
+
+    position: fixed;
+    background-color: white;
+}
+
+/* 1. Logo y nombre de la izquierda - Navegador */
+
+.logoNom {
+    max-width: 159px;
+    width: 100%;
+    height: fit-content;
+
+    display: flex;
+    justify-content: space-between;
+}
+
+.logoNom p {
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 18px;
+    line-height: 100%;
+    letter-spacing: 2%;
+    color: #1B1F2D;
+}
+/* FIN ---------------------------------- */
+
+/* 2. Lista - Navegador */
+nav ul {
+    max-width: 458px;
+    width: 100%;
+    height: fit-content;
+
+    display: flex;
+    justify-content: space-between;
+}
+
+nav ul li a {
+    font-weight: 400;
+    font-style: normal;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 2%;
+    color: #333333;
+}
+/* FIN ---------------------------------- */
+
+/* 3. Notificación y User - Navegador */
+
+.notifiacionUserLog{
+    max-width: 90px;
+    width: 100%;
+    height: fit-content;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* FIN ---------------------------------- */
+
+/* B. Contenidos centrar */
+
+/* 1. Buscador de viaje centrar - Contenidos centrar */
+.buscadorCentrar {
+    max-width: 1240px;
+    width: 100%;
+    height: 500px;
+
+    background-image: url(img/img-main/bg-buscador.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.buscadorCentrar h1 {
+    max-width: 613px;
+    width: 100%;
+    height: 38px;
+
+    text-align: center;
+
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 32px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+
+    color: #FFFFFF;
+}
+
+.buscadorCentrar p {
+    max-width: 650px;
+    width: 100%;
+    height: 56px;
+
+    font-weight: 400;
+    font-style: normal;
+    font-size: 20px;
+    line-height: 140%;
+    letter-spacing: 2%;
+    text-align: center;
+
+    color: #FFFFFF;
+}
+
+/* --------------------- */
+
+/* 1.1 Buscador de viaje centrar - Contenidos centrar */
+
+form {
+    max-width: 1030px;
+    width: 100%;
+    height: 64px;
+
+    background-color: white;
+
+    border-radius: 8px;
+    box-shadow: 0px 4px 37px 0px #00000026;
+
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+
+    position: absolute;
+    top: 548px;
+    left: 205px;
+}
+
+form img {
+    padding-top: 2px;
+}
+
+form button {
+    max-width: 148px;
+    width: 100%;
+    height: 44px;
+
+    background-color: #2F80ED;
+    border: none;
+    border-radius: 6px;
+
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 15px;
+    line-height: 20px;
+    letter-spacing: 2%;
+    color: #FFFFFF;
+}
+
+form input {
+    max-width: 142px;
+    width: 100%;
+    border: none;
+    background-color: transparent;
+    padding: 0px;
+
+    font-weight: 400;
+    font-style: normal;
+    font-size: 14px;
+    line-height: 140%;
+    letter-spacing: 2%;
+
+    outline: none;
+}
+
+form input::placeholder {
+    color: #4F4F4F;
+    font-family: 'SF Pro Display', sans-serif;
+}
+
+.inputCriteri {
+    border-radius: 4px;
+    background-color: #F2F2F2;
+    
+    display: flex;
+    align-items: center;
+    padding-left: 10px;
+    box-sizing: border-box;
+    gap: 10px;
+}
+
+.inputSearch {
+    max-width: 260px;
+    width: 100%;
+    height: 43px;
+}
+
+.inputDateIn {
+    max-width: 170px;
+    width: 100%;
+    height: 43px;
+}
+
+.inputDateOn {
+    max-width: 170px;
+    width: 100%;
+    height: 43px;
+}
+
+.inputGuest {
+    max-width: 210px;
+    width: 100%;
+    height: 43px;
+}
+
+

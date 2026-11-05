@@ -1,0 +1,96 @@
+body {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+table {
+    border-collapse: collapse;
+}
+
+h1 {
+    font-size: 32px;
+}
+
+td {
+    padding: 10px;
+    text-align: center;
+
+    border-bottom: 1px solid rgba(128, 128, 128, 0.315);
+    width: 200px;
+    height: 50px;
+
+    font-size: 20px;
+}
+
+p {
+    margin: 0px;
+}
+
+#pati {
+
+}
+
+.pati1 {
+    background-color: rgb(195, 253, 229);
+    width: 100%;
+    height: 100px;
+    border-radius: 6px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 24px;
+}
+
+.taller1 {
+    background-color: rgb(203, 227, 255);
+    width: 300px;
+    height: 100px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-radius: 6px;
+    font-size: 24px;
+}
+
+#projecte {
+
+}
+
+.projecte1 {
+    background-color: rgb(255, 203, 255);
+    width: 200px;
+    height: 100px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-radius: 6px;
+    font-size: 24px;
+}
+
+#footer {
+    text-align: center;
+    border-bottom: none;
+    font-size: 24px;
+}
+
+.tabla2 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+
+    border: 1px solid rgba(54, 54, 54, 0.158);
+    width: fit-content;
+    height: fit-content;
+    box-sizing: border-box;
+    padding: 20px;
+    border-radius: 20px;
+}

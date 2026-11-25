@@ -412,6 +412,10 @@ form input::placeholder {
     gap: 20px;
 }
 
+.gap40px {
+    gap: 40px;
+}
+
 .gap50px {
     gap: 50px;
 }

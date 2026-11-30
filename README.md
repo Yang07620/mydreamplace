@@ -1,37 +1,37 @@
 # ✈️ MyDreamPlace
 
-**MyDreamPlace** is a travel and booking website designed to help users discover their dream destinations and plan their next holidays.
+**MyDreamPlace** es una página web de viajes y reservas diseñada para ayudar a los usuarios a descubrir sus destinos soñados y planificar sus próximas vacaciones.
 
-The platform provides a simple and attractive interface where users can explore different travel destinations, find accommodation and get inspired for their next adventure.
+La plataforma ofrece una interfaz sencilla y atractiva donde los usuarios pueden explorar diferentes destinos turísticos, buscar alojamientos e inspirarse para su próxima aventura.
 
-## 🔗 Project Links
+## 🔗 Enlaces del proyecto
 
-- **GitHub Repository:** [MyDreamPlace](https://github.com/Yang07620/mydreamplace)
-- **Figma Design:** [Traveler and Booking UI Kit](https://www.figma.com/design/y0fxuA2gb3ACE46J15t37N/Traveler-And-Booking-UI-Kits--Community-?node-id=1-1621&p=f)
+- **Repositorio de GitHub:** [MyDreamPlace](https://github.com/Yang07620/mydreamplace)
+- **Diseño de Figma:** [Traveler and Booking UI Kit](https://www.figma.com/design/y0fxuA2gb3ACE46J15t37N/Traveler-And-Booking-UI-Kits--Community-?node-id=1-1621&p=f)
 
-## 🌍 Main Features
+## 🌍 Características principales
 
-- **Explore Destinations:** Discover different destinations around the world.
-- **Travel Inspiration:** Find new places and ideas for your next trip.
-- **Accommodation:** Explore hotels and places to stay.
-- **Booking Experience:** Enjoy a simple and user-friendly booking interface.
-- **Responsive Design:** Designed to provide a good experience on different screen sizes.
+- **Explorar destinos:** Descubrir diferentes destinos turísticos de todo el mundo.
+- **Inspiración para viajar:** Encontrar nuevos lugares e ideas para las próximas vacaciones.
+- **Alojamientos:** Explorar hoteles y diferentes opciones de alojamiento.
+- **Experiencia de reserva:** Disfrutar de una interfaz sencilla e intuitiva para organizar viajes.
+- **Diseño responsive:** Adaptación de la página web a diferentes tamaños de pantalla y dispositivos.
 
-## 🛠️ Technologies
+## 🛠️ Tecnologías utilizadas
 
 - HTML5
 - CSS3
 - JavaScript
-- Figma (UI/UX Design)
+- Figma (diseño UI/UX)
 
-## 🎯 Project Objective
+## 🎯 Objetivo del proyecto
 
-The main objective of MyDreamPlace is to create an attractive and easy-to-use travel website that makes discovering destinations and planning holidays a simple and enjoyable experience.
+El objetivo principal de MyDreamPlace es crear una página web de viajes atractiva y fácil de utilizar, que permita descubrir destinos y planificar vacaciones de una manera sencilla y agradable.
 
-## 👨‍💻 Author
+## 👨‍💻 Autor
 
-Created as a web design and development project.
+Proyecto realizado como práctica de diseño y desarrollo web.
 
 ---
 
-**MyDreamPlace – Discover your next adventure! 🌎**
+**MyDreamPlace – ¡Descubre tu próxima aventura! 🌎**

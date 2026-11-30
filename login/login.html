@@ -8,39 +8,48 @@
     <link href="https://fonts.cdnfonts.com/css/sf-pro-display" rel="stylesheet">
 </head>
 <body>
-    <div>
-        <form action="" class="form-box">
-            <h1>Sign in</h1>
+    <nav>
+        <div class="logoNom">
+            <img src="../img/img-nav/logo.png" alt="">
+            <p>my Dream Place</p>
+        </div>
+    </nav>
 
-            <div class="inputBox">
-                <label for="inputEmal">
-                    <p>Email address</p>
-                </label>
-                <input type="text" id="inputEmal">
-            </div>
+    <form action="" class="form-box">
+        <h1>Sign in</h1>
 
-            <div class="inputBox">
-                <label for="inputPass">
-                    <p>Password</p>
-                </label>
-                <div class="inputBoxPass">
-                    <input type="password" id="inputPass">
-                    <img src="/img/img-login/eye 1.png" alt="" id="eyes">
-                </div>
-            </div>
-
-            <div class="cBoxAndFpass">
-                <div class="CheckBox">
-                    <input type="checkbox" name="" id="inputCheck">
-                    <label for="inputCheck">
-                        <p>Keep me signed in</p>
+        <div class="flexMid">
+            <div class="flexPartTop">
+                <div class="inputBox">
+                    <label for="inputEmal">
+                        <p>Email address</p>
                     </label>
+                    <input type="text" id="inputEmal">
                 </div>
 
-                <a href="" id="fPass">Forgot password?</a>
-            </div>
+                <div class="inputBox">
+                    <label for="inputPass">
+                        <p>Password</p>
+                    </label>
+                    <div class="inputBoxPass">
+                        <input type="password" id="inputPass">
+                        <img src="/img/img-login/eye 1.png" alt="" id="eyes">
+                    </div>
+                </div>
 
-            <button class="buttonLogEmail"><p>Continue with email</p></button>
+                <div class="cBoxAndFpass">
+                    <div class="CheckBox">
+                        <input type="checkbox" name="" id="inputCheck">
+                        <label for="inputCheck">
+                            <p>Keep me signed in</p>
+                        </label>
+                    </div>
+
+                    <a href="" id="fPass">Forgot password?</a>
+                </div>
+
+                <button class="buttonLogEmail"><p>Continue with email</p></button>
+            </div>
 
             <div class="borderMid"></div>
 
@@ -50,11 +59,11 @@
                 <button class="esButtAPI" id="google"><img src="/img/img-login/image 4.png" alt=""><p>Continue with Google</p></button>
                 <button class="esButtAPI" id="facebook"><img src="/img/img-login/facebook 1.png" alt=""><p>Continue with Facebook</p></button>
             </div>
+        </div>
 
-            <div class="withOutacc">
-                <a href="">Don't have an account? <p id="registre">Register</p></a>
-            </div>
-        </form>
-    </div>
+        <div class="withOutacc">
+            <p>Don't have an account?</p><a id="registre">Register</a>
+        </div>
+    </form>
 </body>
 </html>

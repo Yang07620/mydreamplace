@@ -1,0 +1,312 @@
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'SF Pro Display', sans-serif;
+    display: flex;
+    justify-content: center;
+}
+
+p, ul, input {
+    margin: 0;
+    padding: 0;
+}
+
+.boxEstructuraTotal {
+    max-width: 1440px;
+    width: 100%;
+    height: fit-content;
+    position: relative;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+}
+
+a {
+    text-decoration: none;
+}
+
+ul {
+    list-style: none;
+}
+
+/* NAVEGADOR */
+
+.nav-box {
+    max-width: 1440px;
+    width: 100%;
+    height: 68px;
+
+    display: flex;
+    gap: 265px;
+    align-items: center;
+    justify-content: center;
+
+    position: fixed;
+    background-color: transparent;
+}
+
+/* Logo y nombre */
+
+.logoNom {
+    max-width: 159px;
+    width: 100%;
+    height: fit-content;
+
+    display: flex;
+    justify-content: space-between;
+}
+
+.logoNom p {
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 100%;
+    letter-spacing: 2%;
+    color: #FFFFFF;
+
+    box-sizing: border-box;
+    padding-top: 5px;
+}
+
+/* Lista de navegación */
+
+nav ul {
+    max-width: 458px;
+    width: 100%;
+    height: fit-content;
+
+    display: flex;
+    justify-content: space-between;
+}
+
+nav ul li a {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 2%;
+    color: #FFFFFF;
+}
+
+/* Notificaciones y usuario */
+
+.notifiacionUserLog {
+    max-width: 90px;
+    width: 100%;
+    height: fit-content;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header{
+    max-width: 1440px;
+    width: 100%;
+    height: 200px;
+
+    background: linear-gradient(to right, #2969BF, #144E9D);
+}
+
+/* FOTOS */
+
+#searchPhoto{
+    width: 20px;
+    height: 20px;
+}
+
+main{
+    background-color: white;
+}
+
+.box-Criteri-left-main{
+    max-width: 295px;
+    width: 100%;
+    height: 119px;
+
+    background-color: #F2F2F2;
+
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.box-Criteri-left-main p{
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 1%;
+}
+
+.box-input{
+    max-width: 259px;
+    width: 100%;
+    height: 44px;
+
+    background-color: #FFFFFF;
+    border: 1px solid #E0E0E0;
+    border-radius: 4px;
+
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    box-sizing: border-box;
+    padding-left: 10px;
+}
+
+#searchbox{
+    height: fit-content;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+
+    max-width: 259px;
+    width: 100%;
+}
+
+#search{
+    border: none;
+}
+
+#search:focus{
+    border: none;
+    outline: none;
+}
+
+/* FOOTER */
+
+footer {
+    max-width: 1440px;
+    width: 100%;
+    height: fit-content;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    padding-top: 85px;
+    gap: 73px;
+}
+
+/* Logo del footer */
+
+.footer-logo-box {
+    max-width: 225px;
+    width: 100%;
+    height: 70px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.logo-p-footer {
+    max-width: 159px;
+    width: 100%;
+    height: 24px;
+
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.p-Your-next {
+    max-width: 197px;
+    height: 40px;
+    width: 100%;
+
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 140%;
+    letter-spacing: 2%;
+    color: #4F4F4F;
+}
+
+.display-right {
+    display: flex;
+    justify-content: right;
+}
+
+/* Listas del footer */
+
+.box-footer {
+    max-width: 1240px;
+    width: 100%;
+    height: fit-content;
+
+    display: flex;
+    justify-content: space-between;
+}
+
+footer ul {
+    max-width: 190px;
+    width: 100%;
+    height: fit-content;
+
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+footer ul a {
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 2%;
+}
+
+.box-footer-lists {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+footer a {
+    color: #4F4F4F;
+}
+
+#seeMore {
+    color: #2F80ED;
+}
+
+/* Línea final del footer */
+
+.linia-end {
+    max-width: 1440px;
+    width: 100%;
+    height: 40px;
+
+    background-color: #EBEBEB;
+
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 140%;
+    color: #4F4F4F;
+
+    display: flex;
+    justify-content: right;
+    align-items: center;
+
+    box-sizing: border-box;
+    padding-right: 190px;
+}
+
+/* UTILIDADES */
+
+.flex-row {
+    display: flex;
+    align-items: center;
+    width: fit-content;
+}
+
+.gap5px {
+    gap: 5px;
+}
+
+/* Explore */
+
+#explore {
+    box-sizing: border-box;
+    padding-left: 80px;
+}

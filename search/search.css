@@ -41,7 +41,7 @@ ul {
     justify-content: center;
 
     position: fixed;
-    background-color: transparent;
+    background: linear-gradient(to right, #2969BF, #144E9D);
 }
 
 /* Logo y nombre */
@@ -126,6 +126,8 @@ main{
     display: flex;
     justify-content: space-evenly;
     align-items: center;
+
+    border-radius: 6px;
 }
 
 .box-Criteri-left-main p{
@@ -171,6 +173,20 @@ main{
 #search:focus{
     border: none;
     outline: none;
+}
+
+#filter{
+    font-weight: 600;
+    font-style: Semibold;
+    font-size: 18px;
+    line-height: 100%;
+    letter-spacing: 2%;
+}
+
+.flex-left-main-content{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
 }
 
 /* FOOTER */

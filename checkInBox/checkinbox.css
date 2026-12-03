@@ -1,0 +1,434 @@
+body{
+    margin: 0px;
+    padding: 0px;
+
+    font-family: 'SF Pro Display', sans-serif;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    min-height: 100vh;
+}
+
+h1, input, button, p{
+    padding: 0px;
+    margin: 0px;
+}
+
+nav{
+    max-width: 1440px;
+    width: 100%;
+    height: 68px;
+
+    box-sizing: border-box;
+    padding-left: 94px;
+    position: fixed;
+    top: 0;
+
+    /* border: 1px solid black; */
+
+    display: flex;
+    align-items: center;
+}
+
+.logoNom {
+    max-width: 159px;
+    width: 100%;
+    height: fit-content;
+
+    display: flex;
+    justify-content: space-between;
+}
+
+.logoNom p {
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 18px;
+    line-height: 100%;
+    letter-spacing: 2%;
+    color: #1B1F2D;
+}
+
+.form-box{
+    max-width: 400px;
+    width: 100%;
+    height: 615px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 60px;
+    position: relative;
+}
+
+form h1{
+    font-weight: 600;
+    font-style: Semibold;
+    font-size: 28px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center; 
+
+    max-width: 400px;
+    width: 100%;
+
+    height: 32px;
+}
+
+.inputBox{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.inputBox p{
+    max-width: 120px;
+    width: 100%;
+    height: 20px;
+
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 14px;
+    line-height: 140%;
+    letter-spacing: 2%;
+}
+
+.inputBox input{
+    max-width: 400px;
+    width: 100%;
+    height: 44px;
+
+    border: none;
+    border-radius: 4px;
+
+    background-color: #F2F2F2;
+    outline: none;
+
+    box-sizing: border-box;
+    padding-left: 10px;
+}
+
+.inputBox input:focus{
+    outline: none;
+    border: none;
+}
+
+#eyes{
+    width: 20px;
+    height: 20px;
+}
+
+#inputPass, #inputPass2{
+    max-width: 346px;
+    width: 100%;
+    height: 21px;
+
+    padding: 0px;
+}
+
+.inputBoxPass{
+    max-width: 400px;
+    width: 100%;
+    height: 44px;
+
+    border-radius: 4px;
+
+    background-color: #F2F2F2;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.CheckBox{
+    max-width: 210px;
+    width: 100%;
+    height: 20px;
+}
+
+#inputCheck {
+    appearance: none;
+    -webkit-appearance: none;
+
+    width: 20px;
+    height: 20px;
+
+    border: 1px solid #BDBDBD;
+    border-radius: 5px;
+
+    background-color: #FFFFFF;
+    cursor: pointer;
+
+    display: inline-grid;
+    place-content: center;
+}
+
+#inputCheck:checked {
+    background-color: #FFFFFF;
+}
+
+#inputCheck:checked::after {
+    content: "✓";
+    color: #333333;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.CheckBox p{
+    max-width: 182px;
+    width: 100%;
+    height: fit-content;
+
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 2%;
+    vertical-align: middle;
+
+    color: #4F4F4F;
+}
+
+.CheckBox{
+    display: flex;
+    height: 20px;
+    align-items: center;
+
+    gap: 10px;
+}
+
+#fPass{
+    max-width: 182px;
+    height: fit-content;
+
+    text-decoration: none;
+    color: #2F80ED;
+
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 2%;
+    text-align: right;
+    vertical-align: middle;
+}
+
+#fPass:hover{
+    text-decoration: underline;
+}
+
+.cBoxAndFpass{
+    max-width: 400px;
+    height: 20px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.buttonLogEmail{
+    max-width: 400px;
+    width: 100%;
+    height: 44px;
+
+    background-color: #2F80ED;
+    border: none;
+    border-radius: 6px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    box-sizing: border-box;
+    flex-shrink: 0;
+}
+
+.buttonLogEmail a{
+    max-width: 133px;
+    width: 100%;
+    height: 20px;
+    
+    color: #FFFFFF;
+    font-family: 'SF Pro Display', sans-serif;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 15px;
+    line-height: 20px;
+    letter-spacing: 2%;
+
+    text-decoration: none;
+}
+
+.borderMid{
+    border: 1px solid #E0E0E0;
+}
+
+.esButtAPI{
+    max-width: 400px;
+    width: 100%;
+    height: 44px;
+
+    border-radius: 6px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    font-family: 'SF Pro Display', sans-serif;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 15px;
+    line-height: 20px;
+    letter-spacing: 2%;
+}
+
+#google{
+    border: 1px solid #E0E0E0;
+    background-color: #FFFFFF;
+
+    color: #4F4F4F;
+}
+
+#facebook{
+    border: none;
+    background-color: #475993;
+    color: #FFFFFF;
+}
+
+.buttAPIflex img{
+    width: 20px;
+    height: 20px;
+}
+
+.buttAPIflex{
+    max-width: 400px;
+    height: fit-content;
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.withOutacc{
+    max-width: 400px;
+    height: fit-content;
+    width: 100%;
+
+    /* display: flex;
+    align-items: center;
+    gap: 5px;
+    justify-content: center; */
+
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 14px;
+    line-height: 18px;
+    letter-spacing: 2%;
+    vertical-align: middle;
+
+    /* text-align: center; */
+}
+
+.withOutacc p{
+    color: #4F4F4F;
+
+    height: 19px;
+    width: fit-content;
+    /* box-sizing: border-box;
+    padding-top: 2px; */
+}
+
+.withOutacc:hover{
+    text-decoration: underline 2px;
+    color: #2F80ED;
+}
+
+#registre{
+    width: fit-content;
+    height: 19px;
+    color: #2F80ED;
+
+    display: inline;
+    text-decoration: none;
+}
+
+.flexPartTop{
+    max-width: 400px;
+    width: 100%;
+    height: fit-content;
+
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.flexMid{
+    max-width: 400px;
+    width: 100%;
+    height: fit-content;
+
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+#frase-medio{
+    position: absolute;
+    max-width: 197px;
+    width: 100%;
+    height: 24px;
+
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 14px;
+    line-height: 18px;
+    letter-spacing: 2%;
+    text-align: center;
+    vertical-align: middle;
+
+    background-color: white;
+    top: 385px;
+    left: 105px;
+    color: #4F4F4F;
+}
+
+.p-h1-pass{
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 16px;
+    line-height: 140%;
+    letter-spacing: 2%;
+    text-align: center;
+
+    max-width: 400px;
+    width: 100%;
+    height: 44px;
+
+    color: #4F4F4F;
+}
+
+.h1-p-box{
+    max-width: 402px;
+    width: 100%;
+    height: fit-content;
+
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.photo-box{
+    max-width: 280px;
+    width: 100%;
+    height: 250px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: #FEE2654D;
+
+    border-radius: 20px;
+}

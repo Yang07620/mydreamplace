@@ -53,7 +53,7 @@ nav{
 .form-box{
     max-width: 400px;
     width: 100%;
-    height: fit-content;
+    height: 615px;
 
     display: flex;
     flex-direction: column;
@@ -380,7 +380,7 @@ form h1{
     vertical-align: middle;
 
     background-color: white;
-    top: 365px;
+    top: 385px;
     left: 105px;
     color: #4F4F4F;
 }

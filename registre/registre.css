@@ -336,7 +336,14 @@ form h1{
     padding-top: 2px; */
 }
 
-#registre{
+.withOutacc:hover{
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 1px;
+    color: #2F80ED;
+}
+
+#sigin{
     width: fit-content;
     height: 19px;
     color: #2F80ED;
